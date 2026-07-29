@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "country": "Nigeria",
+    "total_states": 37,
+    "total_lgas": 774,
+    "total_geopolitical_zones": 6,
+    "source_lga_data": "https://github.com/temikeezy/nigeria-geojson-data (MIT licensed)",
+    "notes": "The Federal Capital Territory (Abuja) is administered as a special territory, not a state, but is included here since it functions as a top-level unit alongside the 36 states and has 6 Area Councils listed under 'lgas' for consistency.",
+    "license": "MIT"
+  },
+  "states": [
+    {
+      "name": "Abia",
+      "slug": "abia",
+      "code": "AB",
+      "capital": "Umuahia",
+      "geopolitical_zone": "South East",
+      "lga_count": 17,
+      "is_fct": false
+    },
+    {
+      "name": "Adamawa",
+      "slug": "adamawa",
+      "code": "AD",
+      "capital": "Yola",
+      "geopolitical_zone": "North East",
+      "lga_count": 21,
+      "is_fct": false
+    },
+    {
+      "name": "Akwa Ibom",
+      "slug": "akwa-ibom",
+      "code": "AK",
+      "capital": "Uyo",
+      "geopolitical_zone": "South South",
+      "lga_count": 31,
+      "is_fct": false
+    },
+    {
+      "name": "Anambra",
+      "slug": "anambra",
+      "code": "AN",
+      "capital": "Awka",
+      "geopolitical_zone": "South East",
+      "lga_count": 21,
+      "is_fct": false
+    },
+    {
+      "name": "Bauchi",
+      "slug": "bauchi",
+      "code": "BA",
+      "capital": "Bauchi",
+      "geopolitical_zone": "North East",
+      "lga_count": 20,
+      "is_fct": false
+    },
+    {
+      "name": "Bayelsa",
+      "slug": "bayelsa",
+      "code": "BY",
+      "capital": "Yenagoa",
+      "geopolitical_zone": "South South",
+      "lga_count": 8,
+      "is_fct": false
+    },
+    {
+      "name": "Benue",
+      "slug": "benue",
+      "code": "BE",
+      "capital": "Makurdi",
+      "geopolitical_zone": "North Central",
+      "lga_count": 23,
+      "is_fct": false
+    },
+    {
+      "name": "Borno",
+      "slug": "borno",
+      "code": "BO",
+      "capital": "Maiduguri",
+      "geopolitical_zone": "North East",
+      "lga_count": 27,
+      "is_fct": false
+    },
+    {
+      "name": "Cross River",
+      "slug": "cross-river",
+      "code": "CR",
+      "capital": "Calabar",
+      "geopolitical_zone": "South South",
+      "lga_count": 18,
+      "is_fct": false
+    },
+    {
+      "name": "Delta",
+      "slug": "delta",
+      "code": "DE",
+      "capital": "Asaba",
+      "geopolitical_zone": "South South",
+      "lga_count": 25,
+      "is_fct": false
+    },
+    {
+      "name": "Ebonyi",
+      "slug": "ebonyi",
+      "code": "EB",
+      "capital": "Abakaliki",
+      "geopolitical_zone": "South East",
+      "lga_count": 13,
+      "is_fct": false
+    },
+    {
+      "name": "Edo",
+      "slug": "edo",
+      "code": "ED",
+      "capital": "Benin City",
+      "geopolitical_zone": "South South",
+      "lga_count": 18,
+      "is_fct": false
+    },
+    {
+      "name": "Ekiti",
+      "slug": "ekiti",
+      "code": "EK",
+      "capital": "Ado Ekiti",
+      "geopolitical_zone": "South West",
+      "lga_count": 16,
+      "is_fct": false
+    },
+    {
+      "name": "Enugu",
+      "slug": "enugu",
+      "code": "EN",
+      "capital": "Enugu",
+      "geopolitical_zone": "South East",
+      "lga_count": 17,
+      "is_fct": false
+    },
+    {
+      "name": "Federal Capital Territory",
+      "slug": "federal-capital-territory",
+      "code": "FC",
+      "capital": "Abuja",
+      "geopolitical_zone": "North Central",
+      "lga_count": 6,
+      "is_fct": true
+    },
+    {
+      "name": "Gombe",
+      "slug": "gombe",
+      "code": "GO",
+      "capital": "Gombe",
+      "geopolitical_zone": "North East",
+      "lga_count": 11,
+      "is_fct": false
+    },
+    {
+      "name": "Imo",
+      "slug": "imo",
+      "code": "IM",
+      "capital": "Owerri",
+      "geopolitical_zone": "South East",
+      "lga_count": 27,
+      "is_fct": false
+    },
+    {
+      "name": "Jigawa",
+      "slug": "jigawa",
+      "code": "JI",
+      "capital": "Dutse",
+      "geopolitical_zone": "North West",
+      "lga_count": 27,
+      "is_fct": false
+    },
+    {
+      "name": "Kaduna",
+      "slug": "kaduna",
+      "code": "KD",
+      "capital": "Kaduna",
+      "geopolitical_zone": "North West",
+      "lga_count": 23,
+      "is_fct": false
+    },
+    {
+      "name": "Kano",
+      "slug": "kano",
+      "code": "KN",
+      "capital": "Kano",
+      "geopolitical_zone": "North West",
+      "lga_count": 44,
+      "is_fct": false
+    },
+    {
+      "name": "Katsina",
+      "slug": "katsina",
+      "code": "KT",
+      "capital": "Katsina",
+      "geopolitical_zone": "North West",
+      "lga_count": 34,
+      "is_fct": false
+    },
+    {
+      "name": "Kebbi",
+      "slug": "kebbi",
+      "code": "KE",
+      "capital": "Birnin Kebbi",
+      "geopolitical_zone": "North West",
+      "lga_count": 21,
+      "is_fct": false
+    },
+    {
+      "name": "Kogi",
+      "slug": "kogi",
+      "code": "KO",
+      "capital": "Lokoja",
+      "geopolitical_zone": "North Central",
+      "lga_count": 21,
+      "is_fct": false
+    },
+    {
+      "name": "Kwara",
+      "slug": "kwara",
+      "code": "KW",
+      "capital": "Ilorin",
+      "geopolitical_zone": "North Central",
+      "lga_count": 16,
+      "is_fct": false
+    },
+    {
+      "name": "Lagos",
+      "slug": "lagos",
+      "code": "LA",
+      "capital": "Ikeja",
+      "geopolitical_zone": "South West",
+      "lga_count": 20,
+      "is_fct": false
+    },
+    {
+      "name": "Nasarawa",
+      "slug": "nasarawa",
+      "code": "NA",
+      "capital": "Lafia",
+      "geopolitical_zone": "North Central",
+      "lga_count": 13,
+      "is_fct": false
+    },
+    {
+      "name": "Niger",
+      "slug": "niger",
+      "code": "NI",
+      "capital": "Minna",
+      "geopolitical_zone": "North Central",
+      "lga_count": 25,
+      "is_fct": false
+    },
+    {
+      "name": "Ogun",
+      "slug": "ogun",
+      "code": "OG",
+      "capital": "Abeokuta",
+      "geopolitical_zone": "South West",
+      "lga_count": 20,
+      "is_fct": false
+    },
+    {
+      "name": "Ondo",
+      "slug": "ondo",
+      "code": "ON",
+      "capital": "Akure",
+      "geopolitical_zone": "South West",
+      "lga_count": 18,
+      "is_fct": false
+    },
+    {
+      "name": "Osun",
+      "slug": "osun",
+      "code": "OS",
+      "capital": "Oshogbo",
+      "geopolitical_zone": "South West",
+      "lga_count": 30,
+      "is_fct": false
+    },
+    {
+      "name": "Oyo",
+      "slug": "oyo",
+      "code": "OY",
+      "capital": "Ibadan",
+      "geopolitical_zone": "South West",
+      "lga_count": 33,
+      "is_fct": false
+    },
+    {
+      "name": "Plateau",
+      "slug": "plateau",
+      "code": "PL",
+      "capital": "Jos",
+      "geopolitical_zone": "North Central",
+      "lga_count": 17,
+      "is_fct": false
+    },
+    {
+      "name": "Rivers",
+      "slug": "rivers",
+      "code": "RI",
+      "capital": "Port Harcourt",
+      "geopolitical_zone": "South South",
+      "lga_count": 23,
+      "is_fct": false
+    },
+    {
+      "name": "Sokoto",
+      "slug": "sokoto",
+      "code": "SO",
+      "capital": "Sokoto",
+      "geopolitical_zone": "North West",
+      "lga_count": 23,
+      "is_fct": false
+    },
+    {
+      "name": "Taraba",
+      "slug": "taraba",
+      "code": "TA",
+      "capital": "Jalingo",
+      "geopolitical_zone": "North East",
+      "lga_count": 16,
+      "is_fct": false
+    },
+    {
+      "name": "Yobe",
+      "slug": "yobe",
+      "code": "YO",
+      "capital": "Damaturu",
+      "geopolitical_zone": "North East",
+      "lga_count": 17,
+      "is_fct": false
+    },
+    {
+      "name": "Zamfara",
+      "slug": "zamfara",
+      "code": "ZA",
+      "capital": "Gusau",
+      "geopolitical_zone": "North West",
+      "lga_count": 14,
+      "is_fct": false
+    }
+  ]
+}
